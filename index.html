@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AG News - Stay Online</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    <div class="theme-toggle" id="themeToggle">
+        <span id="themeIcon">🌙</span>
+    </div>
+
+    <div class="header">
+        <div class="logo">
+            <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" fill="currentColor" viewBox="0 0 16 16">
+                <path d="M0 2a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v12.5A1.5 1.5 0 0 1 
+               14.5 16h-13A1.5 1.5 0 0 1 0 14.5V2zm3 1a1 1 0 0 0-1 
+               1v10.5a.5.5 0 0 0 .5.5H14V3H3z" />
+                <path d="M3 4h10v2H3V4zm0 3h10v2H3V7zm0 3h10v2H3v-2z" />
+            </svg>
+            <span class="logo-text">AG News</span>
+        </div>
+
+        <p class="tagline">News that defines the now</p>
+    </div>
+
+
+
+
+    <div class="search">
+        <input type="text" class="search-box" placeholder="Search news.." id="searchInput" />
+        <div class="categories">
+            <button class="category-btn active" data-category="general">General</button>
+            <button class="category-btn" data-category="business">Business</button>
+            <button class="category-btn" data-category="entertainment">Entertainment</button>
+            <button class="category-btn" data-category="health">Health</button>
+            <button class="category-btn" data-category="science">Science</button>
+            <button class="category-btn" data-category="sports">Sports</button>
+            <button class="category-btn" data-category="technology">Technology</button>
+        </div>
+    </div>
+
+    <div class="news-grid" id="newsGrid"></div>
+    <div class="loading" id="loading" style="display: none;">Loading news...</div>
+    <div class="error" id="error" style="display: none;"></div>
+    <div class="end-message" id="endMessage" style="display: none;">
+        © 2025 AG News · Stay informed. Stay ahead
+    </div>
+
+
+    <script src="app.js"></script>
+</body>
+
+</html>
